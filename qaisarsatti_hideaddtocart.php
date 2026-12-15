@@ -3,7 +3,7 @@
  * Plugin Name: Qaisar Satti Hide Add To Cart
  * Plugin URI: https://store.qaisarsatti.com
  * Description: Hide Add to cart for not logged in 
- * Version: 1.1.0
+ * Version: 1.1.1
  * Text Domain: Qaisar Satti Store
  * Author: Qaisar Satti
  * Author URI: https://store.qaisarsatti.com

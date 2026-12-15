@@ -4,6 +4,9 @@ https://store.qaisarsatti.com/download/free-woocommerce-hide-add-to-cart-plugin/
 
 ## Changelog
 
+**1.1.1**
+- Released under the MIT license. Added a LICENSE file.
+
 **1.1.0**
 - Guests can't buy in block themes, through ?add-to-cart= links or through the Store API either.
 - - Declares compatibility with WooCommerce High-Performance Order Storage (HPOS) and the cart and checkout blocks.
